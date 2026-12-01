@@ -4,7 +4,7 @@
 
 1. Confirm that the project license and any third-party notices cover what the release distributes. IBM Plex Mono carries its [own license](../Resources/Fonts/OFL.txt).
 2. Set the version and build number in [`Support/Minote.xcconfig`](../Support/Minote.xcconfig). Update the [changelog](../CHANGELOG.md) and keep an `Unreleased` heading for subsequent work.
-3. Run `scripts/test.sh`, run the iOS tests in Xcode, and smoke-test writing, reopening, and locking a sample library.
+3. Run `scripts/test.sh --no-parallel`, run the iOS tests in Xcode, and smoke-test writing, reopening, and locking a sample library.
 
 ## GitHub Releases for macOS
 

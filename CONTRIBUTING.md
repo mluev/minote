@@ -9,7 +9,7 @@ Report security issues through the [private reporting process](SECURITY.md).
 See the [installation guide](docs/install.md) for toolchain setup and the [architecture guide](docs/architecture.md) to find the relevant code.
 
 ```bash
-scripts/test.sh
+scripts/test.sh --no-parallel
 scripts/build-app.sh --debug --run
 ```
 
