@@ -70,7 +70,7 @@ done
 plutil -lint "$INFO" >/dev/null
 
 cp Resources/Fonts/*.ttf Resources/Fonts/OFL.txt "$APP/Contents/Resources/Fonts/"
-cp Resources/AppIcon.icns Resources/Credits.rtf Support/PrivacyInfo.xcprivacy Support/container-migration.plist "$APP/Contents/Resources/"
+cp LICENSE Resources/AppIcon.icns Resources/Credits.rtf Support/PrivacyInfo.xcprivacy Support/container-migration.plist "$APP/Contents/Resources/"
 
 # Ad-hoc signature with the App Store entitlements, so local builds run in the
 # same sandbox as the shipping app.
