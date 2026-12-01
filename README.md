@@ -32,7 +32,7 @@
 Build the Mac app from source with a Swift 6.2 or later toolchain. Minote runs on macOS 15 or later.
 
 ```bash
-git clone https://github.com/romaluev/minote.git
+git clone https://github.com/mluev/minote.git
 cd minote
 scripts/build-app.sh
 open build/Minote.app

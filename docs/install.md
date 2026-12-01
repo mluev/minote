@@ -12,7 +12,7 @@ swift --version
 Run `swift --version` after the installer finishes. Build the app from a checkout of the repository.
 
 ```bash
-git clone https://github.com/romaluev/minote.git
+git clone https://github.com/mluev/minote.git
 cd minote
 scripts/build-app.sh
 open build/Minote.app

@@ -1,6 +1,6 @@
 # Contributing to Minote
 
-Use [GitHub Issues](https://github.com/romaluev/minote/issues) for bugs and feature requests. Include the Minote build, OS version, and the smallest example someone else can reproduce. For layout or Markdown rendering, a sample `.md` file and a screenshot help. Replace private note content with sample text before attaching it.
+Use [GitHub Issues](https://github.com/mluev/minote/issues) for bugs and feature requests. Include the Minote build, OS version, and the smallest example someone else can reproduce. For layout or Markdown rendering, a sample `.md` file and a screenshot help. Replace private note content with sample text before attaching it.
 
 Report security issues through the [private reporting process](SECURITY.md).
 
