@@ -42,6 +42,8 @@ targets:
       - path: Sources/Minote
       - path: Resources/Assets.xcassets
       - path: Resources/Credits.rtf
+      - path: LICENSE
+        buildPhase: resources
       - path: Resources/Fonts
         type: folder
         buildPhase: resources
@@ -70,6 +72,8 @@ targets:
     sources:
       - path: Apps/iOS
       - path: Resources/Assets.xcassets
+      - path: LICENSE
+        buildPhase: resources
       - path: Resources/Fonts
         type: folder
         buildPhase: resources
