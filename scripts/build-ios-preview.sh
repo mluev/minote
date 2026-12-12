@@ -44,7 +44,7 @@ plutil -replace CFBundleIconFile -string AppIcon "$INFO"
 plutil -lint "$INFO" >/dev/null
 
 cp Resources/Fonts/*.ttf Resources/Fonts/OFL.txt "$APP/Contents/Resources/Fonts/"
-cp Resources/AppIcon.icns Support/PrivacyInfo.xcprivacy "$APP/Contents/Resources/"
+cp LICENSE Resources/AppIcon.icns Support/PrivacyInfo.xcprivacy "$APP/Contents/Resources/"
 codesign --force --sign - --timestamp=none --entitlements Support/Minote.entitlements "$APP"
 echo "Built $APP"
 

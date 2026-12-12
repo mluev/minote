@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a problem with Minote
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Minote build and OS version
+      placeholder: e.g. 1.0.0 (3) from source, macOS 15.6
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe what you did. If needed, attach a sample note with fictional content.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Include any visible error message or a screenshot with private information removed.
+    validations:
+      required: true

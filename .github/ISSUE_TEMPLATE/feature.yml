@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Minote
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What are you trying to do?
+      description: Describe your workflow and where it gets difficult.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What change would help?
+      description: Mention which devices or platforms it would affect.
+    validations:
+      required: true
